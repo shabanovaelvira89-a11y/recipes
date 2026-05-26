@@ -8,7 +8,7 @@ export default function Header() {
          <div className="container">
             <nav className={`flex items-center justify-between gap-4`}>
                <Logo />
-               <Menu hideHome={true} />
+               <Menu />
                <Socials />
             </nav>
          </div>
