@@ -1,5 +1,3 @@
-'use client'
-
 import BigTitle from '@/components/custom/BigTitle'
 import ContactForm from '@/components/pages/contact/ContactForm'
 import ContactRecipes from '@/components/pages/contact/ContactRecipes'
